@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import "./globals.css";
 import { FC, ReactNode } from "react";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Create Next App",

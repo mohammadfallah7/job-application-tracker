@@ -1,3 +1,4 @@
+import { Navbar } from "@/components/common";
 import type { Metadata } from "next";
 import { FC, ReactNode } from "react";
 import "./globals.css";
@@ -14,7 +15,10 @@ interface RootLayoutProps {
 const RootLayout: FC<RootLayoutProps> = ({ children }) => {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <Navbar />
+        {children}
+      </body>
     </html>
   );
 };

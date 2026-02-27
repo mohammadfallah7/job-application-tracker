@@ -1,4 +1,5 @@
-import { cn, getNavbarItems } from "@/lib";
+import { getNavbarItems } from "@/config";
+import { cn } from "@/lib";
 import { LucideBriefcase } from "lucide-react";
 import Link from "next/link";
 import { Button } from "../ui";

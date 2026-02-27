@@ -1,8 +1,8 @@
 "use client";
 
+import { Button } from "@/components/ui";
 import Image from "next/image";
 import { useState } from "react";
-import { Button } from "../ui";
 
 type Tab = "organize" | "hired" | "boards";
 
@@ -39,30 +39,28 @@ export const HeroImages = () => {
           </div>
 
           <div className="relative mx-auto max-w-5xl overflow-hidden rounded-lg border shadow-xl">
-            {activeTab === "organize" && (
-              <Image
-                src="/hero1.png"
-                alt="Organize Applications Image"
-                width={1200}
-                height={800}
-              />
-            )}
-            {activeTab === "hired" && (
-              <Image
-                src="/hero2.png"
-                alt="Get Hired Image"
-                width={1200}
-                height={800}
-              />
-            )}
-            {activeTab === "boards" && (
-              <Image
-                src="/hero3.png"
-                alt="Manage Boards Image"
-                width={1200}
-                height={800}
-              />
-            )}
+            <Image
+              src="/hero1.png"
+              alt="Organize Applications Image"
+              width={1200}
+              height={800}
+              className={activeTab !== "organize" ? "hidden" : ""}
+              priority
+            />
+            <Image
+              src="/hero2.png"
+              alt="Get Hired Image"
+              width={1200}
+              height={800}
+              className={activeTab !== "hired" ? "hidden" : ""}
+            />
+            <Image
+              src="/hero3.png"
+              alt="Manage Boards Image"
+              width={1200}
+              height={800}
+              className={activeTab !== "boards" ? "hidden" : ""}
+            />
           </div>
         </div>
       </div>

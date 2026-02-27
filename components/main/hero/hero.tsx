@@ -1,6 +1,6 @@
+import { Button } from "@/components/ui";
 import { LucideArrowRight } from "lucide-react";
 import Link from "next/link";
-import { Button } from "../ui";
 
 export const Hero = () => {
   return (

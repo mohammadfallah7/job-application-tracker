@@ -18,7 +18,7 @@ export const Hero = () => {
             className="font-medium md:h-12 md:px-8 md:text-lg"
             asChild
           >
-            <Link href="/login">
+            <Link href="/sign-up">
               Start for free
               <LucideArrowRight className="size-4 md:size-5" />
             </Link>

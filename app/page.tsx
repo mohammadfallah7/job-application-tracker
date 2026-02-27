@@ -1,4 +1,4 @@
-import { Hero } from "@/components/main";
+import { Hero, HeroImages } from "@/components/main";
 
 const HomePage = () => {
   return (
@@ -6,6 +6,7 @@ const HomePage = () => {
       <main className="flex-1">
         {/* Hero section */}
         <Hero />
+        <HeroImages />
       </main>
     </div>
   );
